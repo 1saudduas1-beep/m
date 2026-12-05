@@ -1,7 +1,7 @@
 {
   "repo": "1saudduas1-beep/m",
   "branch": "main",
-  "updated": "2026-12-02T00:20:35.237Z",
+  "updated": "2026-12-05T03:12:07.984Z",
   "subjects": [
     {
       "name": "إحصاء",
@@ -91,6 +91,11 @@
     {
       "name": "clinical skills",
       "files": [
+        {
+          "name": "CVS_Complete_cilencl.pdf",
+          "size": 778324,
+          "url": "https://raw.githubusercontent.com/1saudduas1-beep/m/main/clinical%20skills/CVS_Complete_cilencl.pdf"
+        },
         {
           "name": "The cardiovascular system.pdf",
           "size": 8603806,
