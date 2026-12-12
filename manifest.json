@@ -1,7 +1,7 @@
 {
   "repo": "1saudduas1-beep/m",
   "branch": "main",
-  "updated": "2026-12-12T01:07:50.667Z",
+  "updated": "2026-12-12T01:30:59.246Z",
   "subjects": [
     {
       "name": "إحصاء",
@@ -145,6 +145,16 @@
           "name": "Diseases of blood vessels.pdf",
           "size": 3470848,
           "url": "https://raw.githubusercontent.com/1saudduas1-beep/m/main/pathology/Diseases%20of%20blood%20vessels.pdf"
+        },
+        {
+          "name": "pathology 2.pdf",
+          "size": 2410592,
+          "url": "https://raw.githubusercontent.com/1saudduas1-beep/m/main/pathology/pathology%202.pdf"
+        },
+        {
+          "name": "pathology 3.pdf",
+          "size": 4339493,
+          "url": "https://raw.githubusercontent.com/1saudduas1-beep/m/main/pathology/pathology%203.pdf"
         }
       ]
     },
