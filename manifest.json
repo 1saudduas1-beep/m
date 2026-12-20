@@ -1,7 +1,7 @@
 {
   "repo": "1saudduas1-beep/m",
   "branch": "main",
-  "updated": "2026-12-14T02:35:34.494Z",
+  "updated": "2026-12-20T01:44:25.703Z",
   "subjects": [
     {
       "name": "إحصاء",
@@ -81,6 +81,11 @@
     {
       "name": "Biochemistry",
       "files": [
+        {
+          "name": "بايو_2.pdf",
+          "size": 620589,
+          "url": "https://raw.githubusercontent.com/1saudduas1-beep/m/main/Biochemistry/%D8%A8%D8%A7%D9%8A%D9%88_2.pdf"
+        },
         {
           "name": "Biochemistry CVS.pdf",
           "size": 1983749,
