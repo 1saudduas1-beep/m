@@ -7,6 +7,10 @@
 "h": "0287e7bf7bac75924a28961a979b84bc24493607",
 "n": 36
 },
+"Anatomy/End.pdf": {
+"h": "e77ca7f8a16a878c3837c7a0af5246209c13e950",
+"n": 24
+},
 "Anatomy/Great vessels.pdf": {
 "h": "8b5e0f3ca4aca2970ff26afe8953e59fd376163b",
 "n": 66
@@ -31,13 +35,13 @@
 "h": "215e1f1e56787630cda7474f04d8473a276fe319",
 "n": 108
 },
-"Anatomy/الاخيرة.pdf": {
-"h": "e77ca7f8a16a878c3837c7a0af5246209c13e950",
-"n": 24
-},
 "Biochemistry/Biochemistry CVS.pdf": {
 "h": "624bb555717f14c4dacc95f252e837a4d47cb943",
 "n": 16
+},
+"Biochemistry/بايو_2.pdf": {
+"h": "9c90048853c94ccc327bb67a4c84cc55f0ee5084",
+"n": 15
 },
 "Embryology/cardiovascular embryology.pdf": {
 "h": "9a4aa440860e23a428dc1b68f693aac8a68432b6",
@@ -71,17 +75,21 @@
 "h": "b89375216ab419ff56dd044de40568fbf8143f09",
 "n": 39
 },
-"pathology/4CONGENITAL HEART DISEASES.pdf": {
-"h": "f95ae330d8c6b5d33f5445f7b52df321b0a8b8bc",
-"n": 85
+"pathology/4CONGENITAL_HEART_DISEASES.pdf": {
+"h": "4371ebe6ca0e7e344402da150fd4e963c010bce6",
+"n": 29
 },
 "pathology/Diseases of blood vessels.pdf": {
 "h": "199974ff7ea0fb06640e888db657a4ea551a991a",
 "n": 56
 },
-"pathology/Heart diseases.pdf": {
-"h": "b89375216ab419ff56dd044de40568fbf8143f09",
-"n": 39
+"pathology/pathology 2.pdf": {
+"h": "f7ef1baf3acb7afe9e4ddf8d7344a67983b4f247",
+"n": 24
+},
+"pathology/pathology 3.pdf": {
+"h": "b454b4f31b382a6c0ad94e1e1250a546f5cbb86f",
+"n": 42
 },
 "practical anatomy/Clinical anatomy of CVS.pdf": {
 "h": "6cdb6c0eccba6cbfb474f1ce08a95f2e9975edbf",
