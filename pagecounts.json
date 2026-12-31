@@ -1,132 +1,4 @@
 {
-"Anatomy/Conducting_system_of_hear.pdf": {
-"h": "e044dffd84658d8a7fcab3d1d78dd31aec3d945e",
-"n": 33
-},
-"Anatomy/Coronary circulation of the heart.pdf": {
-"h": "0287e7bf7bac75924a28961a979b84bc24493607",
-"n": 36
-},
-"Anatomy/End.pdf": {
-"h": "e77ca7f8a16a878c3837c7a0af5246209c13e950",
-"n": 24
-},
-"Anatomy/Great vessels.pdf": {
-"h": "8b5e0f3ca4aca2970ff26afe8953e59fd376163b",
-"n": 66
-},
-"Anatomy/Heart anatomy.pdf": {
-"h": "249c0d0667fe95468e8f5fe84406873d8fe1085d",
-"n": 52
-},
-"Anatomy/Heart valves anatomy.pdf": {
-"h": "b4dc3cab2934299c5a99bc3eb77d27427fb24717",
-"n": 53
-},
-"Anatomy/Major systemic arterialvenous ,pathways anatomy.pdf": {
-"h": "fd10a7f22991f1d63d85e32641683d6054fe191a",
-"n": 105
-},
-"Anatomy/Mediastinum.pdf": {
-"h": "fc4202a87e312b52f07ee3f4bfe83aa3dd8edee3",
-"n": 120
-},
-"Anatomy/Pericardium_anatom.pdf": {
-"h": "215e1f1e56787630cda7474f04d8473a276fe319",
-"n": 108
-},
-"Biochemistry/Biochemistry CVS.pdf": {
-"h": "624bb555717f14c4dacc95f252e837a4d47cb943",
-"n": 16
-},
-"Biochemistry/بايو_2.pdf": {
-"h": "9c90048853c94ccc327bb67a4c84cc55f0ee5084",
-"n": 15
-},
-"Embryology/cardiovascular embryology.pdf": {
-"h": "9a4aa440860e23a428dc1b68f693aac8a68432b6",
-"n": 40
-},
-"Histology/Histology.pdf": {
-"h": "36164291849152717b6d644e3e7c33d31d8a9f03",
-"n": 59
-},
-"Pharmacology/Pharmacology CVS-Copy.pdf": {
-"h": "ad26f9fb525ac9ce98b5facc308e2b1c68e4b3df",
-"n": 36
-},
-"Physiology/CVS BLOCK-Medicine-2026.pdf": {
-"h": "d54d3cdc637973ef334c506c4b0f02bc93a0b5a7",
-"n": 74
-},
-"clinical skills/CVS_Complete_cilencl.pdf": {
-"h": "b425a16b4657ab91f4396dc1c026e5af2846aedf",
-"n": 41
-},
-"clinical skills/CVS_Complete_corrected (1).pdf": {
-"h": "22a475a56a6d4e51396adb3c6eeecf1f8432e33d",
-"n": 43
-},
-"clinical skills/The cardiovascular system.pdf": {
-"h": "b80023b233deba50f19f55e3d1442aea742b485c",
-"n": 39
-},
-"pathology/1Heart Failure, Rheumatic Fever.pdf": {
-"h": "b89375216ab419ff56dd044de40568fbf8143f09",
-"n": 39
-},
-"pathology/4CONGENITAL_HEART_DISEASES.pdf": {
-"h": "4371ebe6ca0e7e344402da150fd4e963c010bce6",
-"n": 29
-},
-"pathology/Diseases of blood vessels.pdf": {
-"h": "199974ff7ea0fb06640e888db657a4ea551a991a",
-"n": 56
-},
-"pathology/pathology 2.pdf": {
-"h": "f7ef1baf3acb7afe9e4ddf8d7344a67983b4f247",
-"n": 24
-},
-"pathology/pathology 3.pdf": {
-"h": "b454b4f31b382a6c0ad94e1e1250a546f5cbb86f",
-"n": 42
-},
-"practical anatomy/Clinical anatomy of CVS.pdf": {
-"h": "6cdb6c0eccba6cbfb474f1ce08a95f2e9975edbf",
-"n": 46
-},
-"practical biochemistry/Cardiac Enzyme.pdf": {
-"h": "b0937c357b35d5f719d0f980e6cbfbe5bda3cdea",
-"n": 8
-},
-"practical biochemistry/practical-biochemistry-lipid-profile.pdf": {
-"h": "91dd3120b918da95559bc030eaf6c58ca159c7c9",
-"n": 8
-},
-"practical histology/Practical Cardiovascular Histology.pdf": {
-"h": "8c2d65b6316e9666090412d1987fe26f81b1c09b",
-"n": 28
-},
-"practical pathology/CVS 1.pdf": {
-"h": "907486e40f99ab03d3badf818fb41e9c3eeee045",
-"n": 42
-},
-"practical pathology/CVS 2.pdf": {
-"h": "cb4c671e6331ca18aade6941e5ce59977acf8077",
-"n": 59
-},
-"practical pathology/تجميع_الصور_المهمة_في_مادة_باثو عملي.pdf": {
-"h": "80c450300ba37c1a27c6689b11dd3b33e6c98bb0",
-"n": 18
-},
-"practical physiology/Vital Signs-practical physiology.pdf": {
-"h": "f6594a6bcea9a618cee05dfebbcb3b77b823bcc6",
-"n": 31
-},
-"practical physiology/practical ECG.pdf": {
-"h": "41d7201088101c2ae1fed100238440f680860602",
-"n": 96
-},
 "إحصاء/إحصاء.pdf": {
 "h": "00fd87aad4dae29f4ce5d430db9d9782b79b1df1",
 "n": 24
@@ -134,6 +6,134 @@
 "إحصاء/ملزمة الإحصاء.pdf": {
 "h": "77f8ca108af71956c546e36e0dddcad9fbffa288",
 "n": 109
+},
+"بلك القلب/Anatomy/Conducting_system_of_hear.pdf": {
+"h": "e044dffd84658d8a7fcab3d1d78dd31aec3d945e",
+"n": 33
+},
+"بلك القلب/Anatomy/Coronary circulation of the heart.pdf": {
+"h": "0287e7bf7bac75924a28961a979b84bc24493607",
+"n": 36
+},
+"بلك القلب/Anatomy/End.pdf": {
+"h": "e77ca7f8a16a878c3837c7a0af5246209c13e950",
+"n": 24
+},
+"بلك القلب/Anatomy/Great vessels.pdf": {
+"h": "8b5e0f3ca4aca2970ff26afe8953e59fd376163b",
+"n": 66
+},
+"بلك القلب/Anatomy/Heart anatomy.pdf": {
+"h": "249c0d0667fe95468e8f5fe84406873d8fe1085d",
+"n": 52
+},
+"بلك القلب/Anatomy/Heart valves anatomy.pdf": {
+"h": "b4dc3cab2934299c5a99bc3eb77d27427fb24717",
+"n": 53
+},
+"بلك القلب/Anatomy/Major systemic arterialvenous ,pathways anatomy.pdf": {
+"h": "fd10a7f22991f1d63d85e32641683d6054fe191a",
+"n": 105
+},
+"بلك القلب/Anatomy/Mediastinum.pdf": {
+"h": "fc4202a87e312b52f07ee3f4bfe83aa3dd8edee3",
+"n": 120
+},
+"بلك القلب/Anatomy/Pericardium_anatom.pdf": {
+"h": "215e1f1e56787630cda7474f04d8473a276fe319",
+"n": 108
+},
+"بلك القلب/Biochemistry/Biochemistry CVS.pdf": {
+"h": "624bb555717f14c4dacc95f252e837a4d47cb943",
+"n": 16
+},
+"بلك القلب/Biochemistry/بايو_2.pdf": {
+"h": "9c90048853c94ccc327bb67a4c84cc55f0ee5084",
+"n": 15
+},
+"بلك القلب/Embryology/cardiovascular embryology.pdf": {
+"h": "9a4aa440860e23a428dc1b68f693aac8a68432b6",
+"n": 40
+},
+"بلك القلب/Histology/Histology.pdf": {
+"h": "36164291849152717b6d644e3e7c33d31d8a9f03",
+"n": 59
+},
+"بلك القلب/Pharmacology/Pharmacology CVS-Copy.pdf": {
+"h": "ad26f9fb525ac9ce98b5facc308e2b1c68e4b3df",
+"n": 36
+},
+"بلك القلب/Physiology/CVS BLOCK-Medicine-2026.pdf": {
+"h": "d54d3cdc637973ef334c506c4b0f02bc93a0b5a7",
+"n": 74
+},
+"بلك القلب/clinical skills/CVS_Complete_cilencl.pdf": {
+"h": "b425a16b4657ab91f4396dc1c026e5af2846aedf",
+"n": 41
+},
+"بلك القلب/clinical skills/CVS_Complete_corrected (1).pdf": {
+"h": "22a475a56a6d4e51396adb3c6eeecf1f8432e33d",
+"n": 43
+},
+"بلك القلب/clinical skills/The cardiovascular system.pdf": {
+"h": "b80023b233deba50f19f55e3d1442aea742b485c",
+"n": 39
+},
+"بلك القلب/pathology/1Heart Failure, Rheumatic Fever.pdf": {
+"h": "b89375216ab419ff56dd044de40568fbf8143f09",
+"n": 39
+},
+"بلك القلب/pathology/4CONGENITAL_HEART_DISEASES.pdf": {
+"h": "4371ebe6ca0e7e344402da150fd4e963c010bce6",
+"n": 29
+},
+"بلك القلب/pathology/Diseases of blood vessels.pdf": {
+"h": "199974ff7ea0fb06640e888db657a4ea551a991a",
+"n": 56
+},
+"بلك القلب/pathology/pathology 2.pdf": {
+"h": "f7ef1baf3acb7afe9e4ddf8d7344a67983b4f247",
+"n": 24
+},
+"بلك القلب/pathology/pathology 3.pdf": {
+"h": "b454b4f31b382a6c0ad94e1e1250a546f5cbb86f",
+"n": 42
+},
+"بلك القلب/practical anatomy/Clinical anatomy of CVS.pdf": {
+"h": "6cdb6c0eccba6cbfb474f1ce08a95f2e9975edbf",
+"n": 46
+},
+"بلك القلب/practical biochemistry/Cardiac Enzyme.pdf": {
+"h": "b0937c357b35d5f719d0f980e6cbfbe5bda3cdea",
+"n": 8
+},
+"بلك القلب/practical biochemistry/practical-biochemistry-lipid-profile.pdf": {
+"h": "91dd3120b918da95559bc030eaf6c58ca159c7c9",
+"n": 8
+},
+"بلك القلب/practical histology/Practical Cardiovascular Histology.pdf": {
+"h": "8c2d65b6316e9666090412d1987fe26f81b1c09b",
+"n": 28
+},
+"بلك القلب/practical pathology/CVS 1.pdf": {
+"h": "907486e40f99ab03d3badf818fb41e9c3eeee045",
+"n": 42
+},
+"بلك القلب/practical pathology/CVS 2.pdf": {
+"h": "cb4c671e6331ca18aade6941e5ce59977acf8077",
+"n": 59
+},
+"بلك القلب/practical pathology/تجميع_الصور_المهمة_في_مادة_باثو عملي.pdf": {
+"h": "80c450300ba37c1a27c6689b11dd3b33e6c98bb0",
+"n": 18
+},
+"بلك القلب/practical physiology/Vital Signs-practical physiology.pdf": {
+"h": "f6594a6bcea9a618cee05dfebbcb3b77b823bcc6",
+"n": 31
+},
+"بلك القلب/practical physiology/practical ECG.pdf": {
+"h": "41d7201088101c2ae1fed100238440f680860602",
+"n": 96
 },
 "علم النفس/مدخل الى علم النفس-1-Copy.pdf": {
 "h": "8663eaf3fc9784767e6ff1932be0cbe5790955d4",
