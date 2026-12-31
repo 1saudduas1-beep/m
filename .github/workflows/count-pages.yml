@@ -1,4 +1,4 @@
-# pc-v1
+# wf-v2
 name: Count pages
 run-name: Count pages
 on:
@@ -14,7 +14,7 @@ jobs:
   run:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: pip install pypdf
       - name: Count pages
         env:
@@ -100,5 +100,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add pagecounts.json
-          git commit -m "Update page counts" || exit 0
-          for i in 1 2 3 4 5 6 7 8 9 10; do git pull --rebase -q && git push && break; sleep $((RANDOM % 6 + 2)); done
+          git diff --cached --quiet && exit 0
+          git commit -m "Update page counts"
+          for i in 1 2 3 4 5 6 7 8 9 10; do git pull --rebase -q && git push && exit 0; git rebase --abort 2>/dev/null || true; sleep $((RANDOM % 6 + 2)); done
+          exit 1
