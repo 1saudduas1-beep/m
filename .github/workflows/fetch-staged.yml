@@ -1,3 +1,4 @@
+# wf-v2
 name: Fetch staged file
 run-name: Fetch ${{ inputs.path }}
 on:
@@ -24,7 +25,7 @@ jobs:
   pull:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Download parts and assemble
         env:
           URLS: ${{ inputs.urls }}
@@ -50,10 +51,10 @@ jobs:
               for idx, u in enumerate(urls):
                   want = sizes[idx] if idx < len(sizes) else None
                   data = None; why = ''
-                  for a in range(10):
+                  for a in range(4):
                       uu = variants(u)[a % 2]
                       try:
-                          req = urllib.request.Request(uu, headers={'User-Agent': UAS[a % 3], 'Accept': '*/*'})
+                          req = urllib.request.Request(uu, headers={'User-Agent': UAS[a % 3], 'Accept': '*/*', 'Referer': 'https://tmpfiles.org/', 'Accept-Language': 'en-US,en;q=0.9'})
                           with urllib.request.urlopen(req, timeout=120) as r:
                               ct = r.headers.get('Content-Type', ''); b = r.read(); st = r.status
                           head = b[:200]
@@ -67,7 +68,7 @@ jobs:
                               data = b; break
                       except Exception as e:
                           why = str(e); print('part', idx + 1, 'try', a + 1, 'error', e, uu)
-                      time.sleep(5 + a * 3)
+                      time.sleep(3 + a * 2)
                   if data is None:
                       sys.exit('DOWNLOAD FAILED part %d/%d (%s): %s' % (idx + 1, len(urls), why, u))
                   o.write(data); h.update(data); total += len(data)
@@ -83,5 +84,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "Add staged file" || exit 0
-          for i in 1 2 3 4 5 6 7 8 9 10; do git pull --rebase -q && git push && break; sleep $((RANDOM % 6 + 2)); done
+          git diff --cached --quiet && exit 0
+          git commit -m "Add staged file"
+          for i in 1 2 3 4 5 6 7 8 9 10; do git pull --rebase -q && git push && exit 0; git rebase --abort 2>/dev/null || true; sleep $((RANDOM % 6 + 2)); done
+          exit 1
