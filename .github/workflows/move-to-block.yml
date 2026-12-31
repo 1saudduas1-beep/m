@@ -1,0 +1,100 @@
+# wf-v3
+name: Move folders into block
+run-name: Move to block ${{ inputs.id }}
+on:
+  workflow_dispatch:
+    inputs:
+      block:
+        description: target block folder
+        required: true
+      folders:
+        description: folders to move, separated by |
+        required: true
+      id:
+        description: request id
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: move-to-block
+jobs:
+  move:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Move, update manifest, push
+        env:
+          BLOCK: ${{ inputs.block }}
+          FOLDERS: ${{ inputs.folders }}
+        run: |
+          cat > /tmp/move.py <<'EOF'
+          import os, json, filecmp, datetime
+          from urllib.parse import quote
+          block = os.environ['BLOCK']
+          repo = os.environ['GITHUB_REPOSITORY']; branch = os.environ['GITHUB_REF_NAME']
+          assert block.startswith('بلك ') and '/' not in block
+          def is_block(n): return n.startswith('بلك ')
+          want = set(os.environ['FOLDERS'].split('|'))
+          old = [d for d in sorted(os.listdir('.')) if d in want and os.path.isdir(d) and not d.startswith('.') and d != '_test' and not is_block(d)]
+          moves = []; clash = []
+          for top in old:
+              for root, _, names in os.walk(top):
+                  for n in names:
+                      src = os.path.join(root, n); dst = os.path.join(block, src)
+                      if os.path.exists(dst) and not filecmp.cmp(src, dst, shallow=False):
+                          clash.append(src)
+                      moves.append((src, dst))
+          if clash:
+              raise SystemExit('different files already exist in the target: ' + ', '.join(clash[:10]))
+          for src, dst in moves:
+              os.makedirs(os.path.dirname(dst), exist_ok=True)
+              os.replace(src, dst)
+          for top in old:
+              for root, _, _ in os.walk(top, topdown=False):
+                  os.rmdir(root)
+          if os.path.isfile('pagecounts.json'):
+              db = json.load(open('pagecounts.json', encoding='utf-8'))
+              db = {(block + '/' + k if k.split('/')[0] in old else k): v for k, v in db.items()}
+              json.dump(db, open('pagecounts.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
+          def url(p):
+              q = lambda x: quote(x, safe="!~*'()")
+              return 'https://raw.githubusercontent.com/' + repo + '/' + q(branch) + '/' + '/'.join(q(x) for x in p.split('/'))
+          groups = {}
+          for root, dirs, names in os.walk('.'):
+              dirs[:] = [d for d in dirs if not d.startswith('.')]
+              for n in names:
+                  p = os.path.join(root, n)[2:]
+                  g = p.split('/')
+                  if len(g) < 2: continue
+                  depth = 2 if is_block(g[0]) and len(g) > 2 and not g[1].endswith('.parts') else 1
+                  folder = '/'.join(g[:depth]); rest = p[len(folder) + 1:]
+                  files = groups.setdefault(folder, {})
+                  if rest == '.gitkeep': continue
+                  head, _, tail = rest.rpartition('/')
+                  if head.endswith('.parts') and (tail == '_meta.json' or (len(tail) == 4 and tail.isdigit())):
+                      e = files.setdefault(head[:-6], {'name': head[:-6], 'size': 0, 'split': True, 'incomplete': True, 'parts': []})
+                      if tail == '_meta.json': e['incomplete'] = False
+                      else:
+                          e['size'] += os.path.getsize(p); e['parts'].append(url(p))
+                  else:
+                      files[rest] = {'name': rest, 'size': os.path.getsize(p), 'url': url(p)}
+          for files in groups.values():
+              for e in files.values():
+                  if 'parts' in e: e['parts'].sort()
+          subjects = [{'name': k, 'files': [v[n] for n in sorted(v)]} for k, v in sorted(groups.items())]
+          now = datetime.datetime.now(datetime.timezone.utc).isoformat()
+          json.dump({'repo': repo, 'branch': branch, 'updated': now, 'subjects': subjects}, open('manifest.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
+          print('moved', len(moves), 'files from', len(old), 'folders')
+          EOF
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5 6 7 8 9 10; do
+            git fetch -q origin "$GITHUB_REF_NAME" && git reset -q --hard FETCH_HEAD && git clean -qfd || { sleep 5; continue; }
+            python3 /tmp/move.py
+            git add -A -f
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Move folders into $BLOCK"
+            git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            sleep $((RANDOM % 6 + 2))
+          done
+          exit 1
