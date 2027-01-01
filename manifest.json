@@ -1,7 +1,7 @@
 {
   "repo": "1saudduas1-beep/m",
   "branch": "main",
-  "updated": "2027-01-01T11:18:27.855Z",
+  "updated": "2027-01-01T13:02:51.831Z",
   "subjects": [
     {
       "name": "إحصاء",
@@ -271,6 +271,11 @@
     {
       "name": "علم النفس",
       "files": [
+        {
+          "name": "الاضطرابات_النفسية.pdf",
+          "size": 11874763,
+          "url": "https://raw.githubusercontent.com/1saudduas1-beep/m/main/%D8%B9%D9%84%D9%85%20%D8%A7%D9%84%D9%86%D9%81%D8%B3/%D8%A7%D9%84%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%A8%D8%A7%D8%AA_%D8%A7%D9%84%D9%86%D9%81%D8%B3%D9%8A%D8%A9.pdf"
+        },
         {
           "name": "علم_النفس_الاجتماعي.pdf",
           "size": 560140,
